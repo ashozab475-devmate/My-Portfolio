@@ -40,6 +40,4 @@ npm start
 
 ## Notes
 
-- ShopSense project screenshots are embedded as base64 data URIs in
-  `lib/projectImages.js`, so no external image files are needed.
-- Update the LinkedIn link in `components/Contact.js` once you have the URL.
+- 
